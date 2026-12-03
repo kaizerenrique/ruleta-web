@@ -197,17 +197,6 @@
                 class="block w-full h-auto aspect-square rounded-full touch-manipulation"></canvas>
         </div>
 
-        {{-- 👇 MENSAJE DE PREPARACIÓN (NUEVO) 👇 --}}
-        <div id="ready-message" class="hidden mt-6 text-center transition-all duration-500">
-            <p class="text-amber-300 font-bold text-2xl animate-pulse" style="font-family: 'Georgia', serif;">
-                👀 Observa los premios...
-            </p>
-            <p class="text-amber-200/70 text-sm mt-1 uppercase tracking-widest">
-                Preparando tu giro...
-            </p>
-        </div>
-        {{-- 👆 FIN MENSAJE PREPARACIÓN 👆 --}}
-
         {{-- Mensaje de resultado --}}
         @if ($premioGanador && $mostrarResultado)
             <div class="mt-5 sm:mt-8 text-center animate-fade-in px-3 max-w-2xl">
@@ -744,7 +733,7 @@
                         const idx = premios.findIndex(p => p.id === ganadorId);
                         if (idx >= 0) girarHacia(idx, esPremio);
                     });
-                }, 4000);
+                }, 5000);
             });
         });
     })();
